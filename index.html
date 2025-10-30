@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Bitácora de Viajes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+    }
+    header, footer {
+      background-color: #f1f1f1;
+      padding: 1em;
+      text-align: center;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      gap: 2em;
+    }
+    nav ul li {
+      display: inline;
+    }
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 2em;
+      gap: 2em;
+    }
+    article {
+      flex: 3;
+      min-width: 300px;
+    }
+    aside {
+      flex: 1;
+      min-width: 200px;
+      background-color: #fafafa;
+      padding: 1em;
+      border-left: 2px solid #ccc;
+    }
+    figure {
+      margin: 1em 0;
+      text-align: center;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+    footer {
+      margin-top: 2em;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mi Bitácora de Viajes</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Destinos</a></li>
+        <li><a href="#">Galería</a></li>
+        <li><a href="#">Sobre Mí</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h2>Explorando Kioto, Japón</h2>
+      <time datetime="2025-05-02">02 de Mayo de 2025</time>
+      <figure>
+        <img src="kyoto-kinkakuji-220752.jpg" alt="Templo en Kioto"> 
+        <figcaption>Templo Kinkaku-ji rodeado de cerezos en flor.</figcaption>
+      </figure>
+      <p>Kioto fue una experiencia mágica. Desde los templos ancestrales hasta los mercados callejeros llenos de sabores únicos, cada rincón tiene algo que contar. Uno de mis momentos favoritos fue ver el atardecer en Fushimi Inari.</p>
+    </article>
+
+    <aside>
+      <h3>Tips de viaje</h3>
+      <ul>
+        <li>Compra un pase de tren regional para ahorrar.</li>
+        <li>Lleva siempre calcetines limpios para visitar templos.</li>
+        <li>Prueba el matcha fresco en las casas de té tradicionales.</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <address>
+      Contacto: viajero@bitacoraviajes.com | Instagram: @bitacoraviajera
+    </address>
+  </footer>
+
+</body>
+</html>
